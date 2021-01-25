@@ -28,3 +28,7 @@ Tiberium is a crystals that suck up minerals and nutrients from the ground like 
 |  army_attack_factor  |    -10%  |    -20%  |    -30%  |    -40%  |    -50%  |
 |  dig_in_speed_factor |    -10%  |    -15%  |    -20%  |    -25%  |    -30%  |
 |  positioning         |     -5%  |    -10%  |    -15%  |    -20%  |    -25%  |
+
+# Standalone Tiberium Spread
+Whant to make a custom senario, submod or dont whant C&C Tech?
+You can [fork it on github!](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic)
