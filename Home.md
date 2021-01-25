@@ -3,6 +3,7 @@ A Tiberium World are a open source Command and Conquer Total Conversion mod for 
 
 ## Features
 - Nations
+- UN/GDI system
 - Tech
 - Tiberium
 
