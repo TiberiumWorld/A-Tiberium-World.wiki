@@ -1,7 +1,7 @@
 ## Tiberium 
 Tiberium is a crystals that suck up minerals and nutrients from the ground like a sponge. They alter the terrain and make it inhospitable for carbon based life. This is represented in game via terrain province and state modifiers.
 
-### Modifiers (WIP)
+### Modifiers
 |  Modifier            |  ![Stage 1](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/interface/modifiers_tiberium_infestation_0_icon.png?raw=true) | ![Stage 2](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/interface/modifiers_tiberium_infestation_1_icon.png?raw=true)  | ![Stage 3](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/interface/modifiers_tiberium_infestation_2_icon.png?raw=true)  | ![Stage 4](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/interface/modifiers_tiberium_infestation_3_icon.png?raw=true) | ![Stage 5](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/interface/modifiers_tiberium_infestation_4_icon.png?raw=true)  |
 |------------------------------------|----------|----------|----------|----------|-----------|
 |  local_manpower                    |    -30%  |    -50%  |    -70%  |    -85%  |    -100%  |
@@ -12,7 +12,7 @@ Tiberium is a crystals that suck up minerals and nutrients from the ground like 
 |  army_speed_factor_for_controller  |    -30%  |    -50%  |    -70%  |    -85%  |    -100%  |
 |  local_resources                   |    -30%  |    -50%  |    -70%  |    -85%  |    -100%  |
 
-#### State
+### State
 |  Modifier            |  ![Stage 1](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/interface/modifiers_tiberium_infestation_0_icon.png?raw=true) | ![Stage 2](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/interface/modifiers_tiberium_infestation_1_icon.png?raw=true)  | ![Stage 3](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/interface/modifiers_tiberium_infestation_2_icon.png?raw=true)  | ![Stage 4](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/interface/modifiers_tiberium_infestation_3_icon.png?raw=true) | ![Stage 5](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/interface/modifiers_tiberium_infestation_4_icon.png?raw=true)  |
 |----------------------|----------|----------|----------|----------|----------|
 |  attrition           |      0%  |      2%  |      4%  |      6%  |      8%  |
