@@ -2,11 +2,11 @@
 Tiberium is a crystals that suck up minerals and nutrients from the ground like a sponge. They alter the terrain and make it inhospitable for carbon based life. This is represented in game via terrain province and state modifiers.
 
 ## Game Rules
-
-https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/game_rules/rule_astroid.png?raw=true
-https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/game_rules/rule_growth.png?raw=true
-https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/game_rules/rule_spread.png?raw=true
-
+| Icon | Name  | Options     |
+|------|-------|-------------| 
+| [Arrival](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/game_rules/rule_astroid.png?raw=true) | Tiberium Arrival |   | Random<br>Start*<br>1995<br>Never
+| [Growth](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/game_rules/rule_growth.png?raw=true)   | Tiberium Growth Rate | Low (10%)<br>Medium (20%)*<br>High (40%)<br>Extream (60%) |
+| [Spread](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/game_rules/rule_spread.png?raw=true)   | Tiberium Spread Rate | Low (20%)<br>Medium (30%)*<br>High (40%)<br>Extream (50%) |
 ## Modifiers
 ### State
 |  Modifier            |  ![Stage 1](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/interface/modifiers_tiberium_infestation_0_icon.png?raw=true) | ![Stage 2](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/interface/modifiers_tiberium_infestation_1_icon.png?raw=true)  | ![Stage 3](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/interface/modifiers_tiberium_infestation_2_icon.png?raw=true)  | ![Stage 4](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/interface/modifiers_tiberium_infestation_3_icon.png?raw=true) | ![Stage 5](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic/blob/main/gfx/interface/modifiers_tiberium_infestation_4_icon.png?raw=true)  |
