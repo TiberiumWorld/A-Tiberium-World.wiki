@@ -6,7 +6,6 @@
 - GDI West Europe
 - GDI East Europe
 ## North America
-- GDI North America (Canada, USA, Mexico)
 - USA
 - Canada
 - Mexico
