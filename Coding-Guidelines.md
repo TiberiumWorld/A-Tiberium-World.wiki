@@ -3,8 +3,25 @@
 # Code Style
 
 ## Braces placement
-Readability WIP
 
+**Good:**
+```
+if {
+    limit = { has_focus = "tiberium" }
+    add_focus = tiberium_deaths
+}
+```
+
+**Bad:**
+```
+if
+{
+    limit = {
+        has_focus = "tiberium"
+    }
+    add_focus = tiberium_deaths
+}
+```
 ### Reasoning
 
 Readability WIP
