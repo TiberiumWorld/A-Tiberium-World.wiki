@@ -12,5 +12,8 @@ A Tiberium World are a open source Command and Conquer Total Conversion mod for 
 ## Framework
 - [[Tiberium|Tiberium Framework]]
 
+## Development
+- [[Coding Guidelines]]
+
 # Tiberium Spread Mechanic
 We have developed a standalone [Tiberium Spread Mechanic](https://github.com/TiberiumWorld/Tiberium-Spread-Mechanic) and this act as our engine of the mod for Tiberium spread growth and usage. This mod is purely focused on Tiberium spread, growth and tech and nothing else and can be used to create new or custom scenarios.
