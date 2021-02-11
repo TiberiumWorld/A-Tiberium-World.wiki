@@ -2,6 +2,7 @@
 | Triggers                            | scope | Usage                                                  | Description |
 |-------------------------------------|-------|--------------------------------------------------------|-------------|
 | has_tiberium_infestation            | state | `limit = { has_tiberium_infestation = yes }`           | |
+| has_tiberium_infestation_country    | country | `limit = { has_tiberium_infestation_country = yes }` | |
 
 | Effects                             | scope | Usage                                                  | Description |
 |-------------------------------------|-------|--------------------------------------------------------|-------------|
