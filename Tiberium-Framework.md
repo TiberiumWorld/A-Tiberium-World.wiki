@@ -1,9 +1,25 @@
+# Implement
+The minimal used files are the following
+```
+  common
+  common/dynamic_modifiers/*
+  common/game_rules
+  common/modifiers
+  common/scripted
+  events
+  gfx
+  interface
+  localisation
+```
+
+## Triggers
 
 | Triggers                            | scope | Usage                                                  | Description |
 |-------------------------------------|-------|--------------------------------------------------------|-------------|
 | has_tiberium_infestation            | state | `limit = { has_tiberium_infestation = yes }`           | |
 | has_tiberium_infestation_country    | country | `limit = { has_tiberium_infestation_country = yes }` | |
 
+## Effects 
 | Effects                             | scope | Usage                                                  | Description |
 |-------------------------------------|-------|--------------------------------------------------------|-------------|
 | add_tiberium_infestation_0          | state | `123 = { add_tiberium_infestation_0 = yes }`           | Add tiberium infestation to a given state|
