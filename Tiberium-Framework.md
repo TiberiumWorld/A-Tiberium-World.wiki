@@ -1,15 +1,19 @@
 # Implement
 The minimal used files are the following
 ```
-  common
+  common/
   common/dynamic_modifiers/*
-  common/game_rules
-  common/modifiers
-  common/scripted
-  events
-  gfx
-  interface
-  localisation
+  common/game_rules/*
+  common/modifiers/*
+  common/scripted_effects/*
+  common/scripted_triggers/*
+  common/weather.txt
+  events/tiberium_core.txt
+  gfx/*
+  interface/*
+  localisation/
+  localisation/tiberium_core_i_english.yml
+  localisation/tiberium_rule_i_english.yml
 ```
 
 ## Triggers
